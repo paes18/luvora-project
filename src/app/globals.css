@@ -23,6 +23,7 @@
 .letter-star{position:absolute;bottom:24px;right:31px;width:23px;height:23px;color:#bd8c9b;opacity:.72}
 .opening:before,.closing:before{background-image:url("/assets/premium/backgrounds/main-bg.jpg")}
 .letter-backdrop{background-image:url("/assets/premium/backgrounds/letter-bg.jpg")}
+.brand-logo{width:34px;height:34px;object-fit:contain}
 .letter-scene{min-height:min(580px,125vw);align-items:center;margin-top:18px}
 .letter-paper{width:min(420px,86vw);height:auto;aspect-ratio:3/4;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;overflow:visible}
 .letter-art{object-fit:contain;z-index:0}

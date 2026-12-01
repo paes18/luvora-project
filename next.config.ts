@@ -1,4 +1,4 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = { distDir: ".next-preview" };
+const nextConfig: NextConfig = {};
 export default nextConfig;
